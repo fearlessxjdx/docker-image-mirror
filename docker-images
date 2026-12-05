@@ -1,3 +1,8 @@
 ghcr.io/mhsanaei/3x-ui
 mariadb:13-ubi
+mariadb:10.11
+seafileltd/seasearch:1.0-latest
+redis
+seafileltd/notification-server:13.0-latest
 seafileltd/seafile-pro-mc:13.0-latest
+seafileltd/thumbnail-server:13.0-latest
